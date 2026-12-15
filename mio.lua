@@ -35,7 +35,7 @@ ZIO.VERSION = "1.0.0"
 -- CONFIG (tweak these, not the code)
 -------------------------------------------------------------------------------
 local CFG = {
-    TOGGLE_KEY      = "RightShift", -- default key of the UI module (Enum.KeyCode name)
+    TOGGLE_KEY      = "Z", -- default key of the UI module (Enum.KeyCode name)
     MAX_AUTO_UNIT   = 2,            -- px per "gui unit" is auto-fit, capped here
     FONT            = 2,            -- Drawing.Fonts.Plex (pixel-ish, closest to MC font)
     FONT_K          = 1.0,          -- text size multiplier (9 gui units * unit * K)
